@@ -1,0 +1,51 @@
+:root {
+    /* CSS Variables */ 
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: solid;
+}
+body {
+    font-family:"Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400px;
+    font-style: normal;
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+img { 
+    border-radius: 20px;
+    max-width: 50%;
+    height: auto;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    
+}
+
+.text1 {
+    margin-top: 10px;
+    width: 320px;
+    height: 400px;
+    background-color:white;
+    
+}
+.text1 p {
+    font-size: 11px; 
+    
+    text-align: center 
+    
+}
+.text1 h2 {
+    font-size: 15px; text-align: center
+
+}
+.attribution {
+    font-size: 11px; text-align: center
+}
+.attribution a{
+ color:   hsl(228, 45%, 44%)
+}
